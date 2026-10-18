@@ -28,8 +28,6 @@
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,git,flask,cpp,java,mysql" />
 </p>
 
-🏆 [Add here if you have any hackathon wins, competition placements, or NSDC internship details worth highlighting]
-
 ---
 
 ### 🚀 Featured Projects
