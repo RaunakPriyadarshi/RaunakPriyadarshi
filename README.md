@@ -21,7 +21,7 @@
 **ML/DL:** [confirm — e.g. TensorFlow, Keras, Scikit-learn, OpenCV]
 **Interests:** [confirm — e.g. Computer Vision, Applied AI, LLM integrations]
 **Tools:** [confirm — e.g. Git, Flask, Streamlit]
-**Certifications:** [add any you have — e.g. IBM, Coursera, NPTEL courses]
+
 
 <!-- Animated skill icons (hover/scroll effect built into the icon set) -->
 <p align="left">
