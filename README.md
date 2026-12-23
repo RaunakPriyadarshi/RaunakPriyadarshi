@@ -1,56 +1,71 @@
 <div align="center">
 
-<!-- Animated typing intro -->
-<a href="https://github.com/RaunakPriyadarshi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Raunak+Priyadarshi+Yadav+%F0%9F%91%8B;M.Tech+Data+Science+%40+IIT+Roorkee;Aspiring+Data+Science+%2F+ML+Engineer" alt="Typing SVG" />
-</a>
+# Hi, I'm Raunak Priyadarshi Yadav 👋
 
-<!-- Animated wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:6DD5FA&height=120&section=header" width="100%"/>
+**AI / Machine Learning Engineer · Data Science · Generative AI**
+
+*Building Intelligent Systems. Turning Ideas Into Impact.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-RaunakPriyadarshi-080B16?style=flat-square&logo=github)](https://github.com/RaunakPriyadarshi)
+<!-- Uncomment once published:
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366F1?style=flat-square)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-06B6D4?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=flat-square&logo=gmail)](mailto:YOUR_EMAIL)
+-->
 
 </div>
 
-🎓 M.Tech in Data Science @ **IIT Roorkee** (Mehta Family School of Data Science and AI), 2026–27
-🎓 B.E. in Computer Science and Engineering — Acharya Institute of Technology, VTU Belagavi (CGPA 9.45/10, First Class with Distinction)
-🎯 Aiming for Data Science / ML Engineer roles
+---
+
+### About Me
+
+I am a Computer Science engineer currently pursuing an **M.Tech in Data Science at IIT Roorkee (2026–2028)**. I enjoy designing practical intelligent systems across Machine Learning, Deep Learning, Natural Language Processing, Generative AI, and autonomous AI agents—turning research ideas into working applications.
+
+- 🎓 **M.Tech — Data Science**, IIT Roorkee *(2026–2028, Currently Pursuing)*
+- 🎓 **B.E. — Computer Science & Engineering**, VTU Belagavi *(Graduated 2025 · **CGPA: 9.45 / 10** · Top 10%)*
+- 🔭 **Currently Exploring:** Advanced LangGraph · LLM Fine-Tuning · LoRA / QLoRA · MLOps · AI Agent Evaluation
 
 ---
 
-### 🛠️ Skills
-**Languages:** [confirm — e.g. Python, Java, C++, SQL]
-**ML/DL:** [confirm — e.g. TensorFlow, Keras, Scikit-learn, OpenCV]
-**Interests:** [confirm — e.g. Computer Vision, Applied AI, LLM integrations]
-**Tools:** [confirm — e.g. Git, Flask, Streamlit]
+### Technical Stack
 
-
-<!-- Animated skill icons (hover/scroll effect built into the icon set) -->
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,git,flask,cpp,java,mysql" />
-</p>
+- **Programming & Data:** Python, SQL, C++, JavaScript, NumPy, Pandas
+- **ML & Deep Learning:** PyTorch, TensorFlow, Scikit-learn, Computer Vision, NLP, Model Evaluation
+- **Generative AI & LLMs:** Transformers, LLMs, RAG, LangChain, LangGraph, Hugging Face, Prompt Engineering
+- **Backend & Databases:** FastAPI, REST APIs, PostgreSQL, FAISS, React, Streamlit
+- **Tools & Deployment:** Git & GitHub, Docker, AWS Fundamentals, Linux, Jupyter
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-**[Vehicle Detection & Counting](https://github.com/RaunakPriyadarshi/Vehicle-Detection-and-Counting)**
-[Need your input: what detection method/model did you use — YOLO, Haar cascades, background subtraction? What's the counting logic — bidirectional? Any accuracy/FPS numbers?]
-`Python` `OpenCV` `[confirm model used]`
-
-**[Diabetic Retinopathy Detection](https://github.com/RaunakPriyadarshi/Diabetic-Retinopathy-Detection)**
-[Need your input: what architecture — CNN from scratch, ResNet, EfficientNet? How many severity classes? What's your validation accuracy/F1-score? Any preprocessing like CLAHE?]
-`Python` `[confirm framework]` `[confirm model]`
-
-**[Gemini AI Integration](https://github.com/RaunakPriyadarshi/gemini_ai)**
-[Need your input: what does this project actually do — a chatbot, a content generator, an API wrapper? What's the use case?]
-`Python` `Gemini API`
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| **[Scientific Image Forgery Detection](https://github.com/RaunakPriyadarshi/Scientific-Image-Forgery-Detection)** | Deep Learning · Computer Vision | DINOv2 ViT backbone + UPerNet decoder in PyTorch for pixel-level forgery localization. |
+| **[Research Paper Copilot](https://github.com/RaunakPriyadarshi/research-paper-copilot)** | Generative AI · RAG · NLP | Hybrid retrieval combining FAISS dense search, BM25 lexical matching, and Groq LLM synthesis. |
+| **[ResearchLens](https://github.com/RaunakPriyadarshi/researchlens)** | ML · NLP · Streamlit | Research paper classification web app built with Python and NLP pipelines. |
+| **[SQLAgent](https://github.com/RaunakPriyadarshi/SQLAgent)** | LLM Applications · SQL · Agents | Experimental natural-language SQL assistant prototype. |
+| **Travel Planner AI Agent** *(In Development)* | AI Agents · LLMs | Stateful agentic workflow for personalized trip planning. |
 
 ---
 
-### 📫 Connect with me
-[https://www.linkedin.com/in/rpy105/](#) · [priyadarshiraunak347@gmail.com](mailto:your-email@example.com)
+### Research Interests
 
+`Large Language Models` · `Retrieval-Augmented Generation` · `AI Agents & Agentic Workflows` · `Transformer Architectures` · `Computer Vision` · `Deep Learning` · `Trustworthy & Reliable AI` · `Model Uncertainty` · `Explainable AI` · `Hallucination Reduction` · `Intelligent Information Retrieval`
 
-<!-- Bottom animated wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DD5FA,100:2E9EF7&height=100&section=footer" width="100%"/>
+*(Areas of active study and curiosity — not formal publications.)*
 
-<div align="center">⭐️ From <a href="https://github.com/RaunakPriyadarshi">RaunakPriyadarshi</a></div>
+---
+
+### Achievements
+
+- 🏆 **Smart India Hackathon — Finalist** (Team Achievement)
+- 🎓 **Academic Excellence — CGPA 9.45 / 10** (B.E. CSE, VTU Belagavi)
+- 📈 **Top 10% Academic Performance** (Undergraduate Engineering)
+- 🥇 **Quiz Competition Winner** — CSA Bangalore Chapter
+
+---
+
+<div align="center">
+  <sub>Open to AI/ML opportunities, research collaborations, and challenging engineering problems.</sub>
+</div>
