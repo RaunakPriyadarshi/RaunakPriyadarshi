@@ -5,7 +5,7 @@
 <br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-RaunakPriyadarshi-080B16?style=for-the-badge&logo=github&logoColor=4CD7F6)](https://github.com/RaunakPriyadarshi)
-<!-- Uncomment once published:
+<!-- Uncomment once ready:
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-4648D4?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00687A?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-Say_Hi-6B38D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
@@ -13,7 +13,7 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `01.` About Me
 
@@ -23,7 +23,7 @@ I am a Computer Science engineer currently pursuing an **M.Tech in Data Science 
 - 🎓 **B.E. — Computer Science & Engineering**, VTU Belagavi *(Graduated 2025 · **CGPA: 9.45 / 10** · Top 10%)*
 - 🔭 **Currently Exploring:** `Advanced LangGraph` · `LLM Fine-Tuning` · `LoRA / QLoRA` · `MLOps` · `AI Agent Evaluation`
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `02.` Technical Stack
 
@@ -56,7 +56,7 @@ I am a Computer Science engineer currently pursuing an **M.Tech in Data Science 
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `03.` Featured Projects
 
@@ -89,7 +89,7 @@ I am a Computer Science engineer currently pursuing an **M.Tech in Data Science 
 
 > **In Development:** *Travel Planner AI Agent* — stateful agentic workflow for personalized multi-step itinerary planning.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `04.` Research Interests
 
@@ -97,7 +97,7 @@ I am a Computer Science engineer currently pursuing an **M.Tech in Data Science 
 
 <sub><i>Listed areas are active research interests and graduate study topics — not formal publications.</i></sub>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `05.` Recognition &amp; Achievements
 
@@ -106,8 +106,6 @@ I am a Computer Science engineer currently pursuing an **M.Tech in Data Science 
 - 📈 **Top 10% Academic Performance** *(Undergraduate Engineering)*
 - 🥇 **Quiz Competition Winner** *(CSA Bangalore Chapter)*
 
----
+<br/>
 
-<div align="center">
-  <sub>Open to AI/ML engineering roles, research collaborations, and challenging intelligent systems problems.</sub>
-</div>
+<img src="./assets/footer-3d.svg" width="100%" alt="Let's Build Something Intelligent." />
