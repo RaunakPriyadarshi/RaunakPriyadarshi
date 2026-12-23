@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Closing neural wave banner">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="50%" stop-color="#080B16"/>
+      <stop offset="100%" stop-color="#101729"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#C0C1FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="120" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="120" fill="url(#fBg)"/>
+    <path fill="none" stroke="url(#wave1)" stroke-width="2"
+      d="M 0,72 Q 150,24 300,72 T 600,72 T 900,72 T 1200,72">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M 0,72 Q 150,24 300,72 T 600,72 T 900,72 T 1200,72;
+                M 0,72 Q 150,112 300,72 T 600,72 T 900,72 T 1200,72;
+                M 0,72 Q 150,24 300,72 T 600,72 T 900,72 T 1200,72"/>
+    </path>
+    <path fill="none" stroke="url(#wave2)" stroke-width="1.5" opacity="0.8"
+      d="M 0,78 Q 150,114 300,78 T 600,78 T 900,78 T 1200,78">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+        values="M 0,78 Q 150,114 300,78 T 600,78 T 900,78 T 1200,78;
+                M 0,78 Q 150,28 300,78 T 600,78 T 900,78 T 1200,78;
+                M 0,78 Q 150,114 300,78 T 600,78 T 900,78 T 1200,78"/>
+    </path>
+    <text x="600" y="48" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">
+      Let's Build Something Intelligent.
+    </text>
+    <text x="600" y="98" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.2">
+      OPEN TO AI/ML ROLES · RESEARCH COLLABORATIONS · INTELLIGENT SYSTEMS
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="15.5" fill="none" stroke="#6366F1" stroke-opacity="0.3"/>
+  </g>
+</svg>
