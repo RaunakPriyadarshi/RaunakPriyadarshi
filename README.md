@@ -1,71 +1,113 @@
 <div align="center">
 
-# Hi, I'm Raunak Priyadarshi Yadav 👋
+<img src="./assets/hero-3d.svg" width="100%" alt="Raunak Priyadarshi Yadav — AI / ML Engineer 3D Banner" />
 
-**AI / Machine Learning Engineer · Data Science · Generative AI**
+<br/><br/>
 
-*Building Intelligent Systems. Turning Ideas Into Impact.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-RaunakPriyadarshi-080B16?style=flat-square&logo=github)](https://github.com/RaunakPriyadarshi)
+[![GitHub](https://img.shields.io/badge/GitHub-RaunakPriyadarshi-080B16?style=for-the-badge&logo=github&logoColor=4CD7F6)](https://github.com/RaunakPriyadarshi)
 <!-- Uncomment once published:
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366F1?style=flat-square)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-06B6D4?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=flat-square&logo=gmail)](mailto:YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-4648D4?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00687A?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-Say_Hi-6B38D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 -->
 
 </div>
 
 ---
 
-### About Me
+### `01.` About Me
 
-I am a Computer Science engineer currently pursuing an **M.Tech in Data Science at IIT Roorkee (2026–2028)**. I enjoy designing practical intelligent systems across Machine Learning, Deep Learning, Natural Language Processing, Generative AI, and autonomous AI agents—turning research ideas into working applications.
+I am a Computer Science engineer currently pursuing an **M.Tech in Data Science at IIT Roorkee (2026–2028)**. My work focuses on building practical intelligent systems across **Machine Learning, Deep Learning, Natural Language Processing, Generative AI, and Autonomous AI Agents**—turning research ideas into clean, working applications.
 
-- 🎓 **M.Tech — Data Science**, IIT Roorkee *(2026–2028, Currently Pursuing)*
+- 🎓 **M.Tech — Data Science**, IIT Roorkee *(2026–2028 · Currently Pursuing)*
 - 🎓 **B.E. — Computer Science & Engineering**, VTU Belagavi *(Graduated 2025 · **CGPA: 9.45 / 10** · Top 10%)*
-- 🔭 **Currently Exploring:** Advanced LangGraph · LLM Fine-Tuning · LoRA / QLoRA · MLOps · AI Agent Evaluation
+- 🔭 **Currently Exploring:** `Advanced LangGraph` · `LLM Fine-Tuning` · `LoRA / QLoRA` · `MLOps` · `AI Agent Evaluation`
 
 ---
 
-### Technical Stack
+### `02.` Technical Stack
 
-- **Programming & Data:** Python, SQL, C++, JavaScript, NumPy, Pandas
-- **ML & Deep Learning:** PyTorch, TensorFlow, Scikit-learn, Computer Vision, NLP, Model Evaluation
-- **Generative AI & LLMs:** Transformers, LLMs, RAG, LangChain, LangGraph, Hugging Face, Prompt Engineering
-- **Backend & Databases:** FastAPI, REST APIs, PostgreSQL, FAISS, React, Streamlit
-- **Tools & Deployment:** Git & GitHub, Docker, AWS Fundamentals, Linux, Jupyter
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 · Programming &amp; Data</strong><br/>
+      <code>Python</code> <code>SQL</code> <code>C++</code> <code>JavaScript</code> <code>NumPy</code> <code>Pandas</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 · ML &amp; Deep Learning</strong><br/>
+      <code>PyTorch</code> <code>TensorFlow</code> <code>Scikit-learn</code> <code>Computer Vision</code> <code>NLP</code> <code>Evaluation</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 · Generative AI &amp; LLMs</strong><br/>
+      <code>Transformers</code> <code>LLMs</code> <code>RAG</code> <code>LangChain</code> <code>LangGraph</code> <code>Hugging Face</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 · Backend &amp; Databases</strong><br/>
+      <code>FastAPI</code> <code>REST APIs</code> <code>PostgreSQL</code> <code>FAISS</code> <code>React</code> <code>Streamlit</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong>05 · Tools &amp; Deployment</strong><br/>
+      <code>Git &amp; GitHub</code> <code>Docker</code> <code>AWS Fundamentals</code> <code>Linux</code> <code>Jupyter</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Featured Projects
+### `03.` Featured Projects
 
-| Project | Focus | Highlights |
-| :--- | :--- | :--- |
-| **[Scientific Image Forgery Detection](https://github.com/RaunakPriyadarshi/Scientific-Image-Forgery-Detection)** | Deep Learning · Computer Vision | DINOv2 ViT backbone + UPerNet decoder in PyTorch for pixel-level forgery localization. |
-| **[Research Paper Copilot](https://github.com/RaunakPriyadarshi/research-paper-copilot)** | Generative AI · RAG · NLP | Hybrid retrieval combining FAISS dense search, BM25 lexical matching, and Groq LLM synthesis. |
-| **[ResearchLens](https://github.com/RaunakPriyadarshi/researchlens)** | ML · NLP · Streamlit | Research paper classification web app built with Python and NLP pipelines. |
-| **[SQLAgent](https://github.com/RaunakPriyadarshi/SQLAgent)** | LLM Applications · SQL · Agents | Experimental natural-language SQL assistant prototype. |
-| **Travel Planner AI Agent** *(In Development)* | AI Agents · LLMs | Stateful agentic workflow for personalized trip planning. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RaunakPriyadarshi/Scientific-Image-Forgery-Detection">Scientific Image Forgery Detection</a></h4>
+      <sub>Deep Learning · Computer Vision · Research</sub><br/><br/>
+      Pixel-level detection and segmentation of manipulated regions in scientific images using a <strong>DINOv2 Vision Transformer</strong> backbone and <strong>UPerNet</strong> decoder in PyTorch.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RaunakPriyadarshi/research-paper-copilot">Research Paper Copilot</a></h4>
+      <sub>Generative AI · RAG · NLP</sub><br/><br/>
+      Interactive research assistant combining <strong>FAISS dense vector search</strong> and <strong>BM25 lexical retrieval</strong> with <strong>Groq-powered LLM</strong> synthesis for grounded answers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RaunakPriyadarshi/researchlens">ResearchLens</a></h4>
+      <sub>Machine Learning · NLP · Streamlit</sub><br/><br/>
+      End-to-end research paper classification web application built with Python, NLP preprocessing, and Streamlit.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RaunakPriyadarshi/SQLAgent">SQLAgent</a></h4>
+      <sub>LLM Applications · SQL · AI Agents</sub><br/><br/>
+      Experimental AI-powered SQL assistant exploring natural-language relational database querying.
+    </td>
+  </tr>
+</table>
+
+> **In Development:** *Travel Planner AI Agent* — stateful agentic workflow for personalized multi-step itinerary planning.
 
 ---
 
-### Research Interests
+### `04.` Research Interests
 
 `Large Language Models` · `Retrieval-Augmented Generation` · `AI Agents & Agentic Workflows` · `Transformer Architectures` · `Computer Vision` · `Deep Learning` · `Trustworthy & Reliable AI` · `Model Uncertainty` · `Explainable AI` · `Hallucination Reduction` · `Intelligent Information Retrieval`
 
-*(Areas of active study and curiosity — not formal publications.)*
+<sub><i>Listed areas are active research interests and graduate study topics — not formal publications.</i></sub>
 
 ---
 
-### Achievements
+### `05.` Recognition &amp; Achievements
 
-- 🏆 **Smart India Hackathon — Finalist** (Team Achievement)
-- 🎓 **Academic Excellence — CGPA 9.45 / 10** (B.E. CSE, VTU Belagavi)
-- 📈 **Top 10% Academic Performance** (Undergraduate Engineering)
-- 🥇 **Quiz Competition Winner** — CSA Bangalore Chapter
+- 🏆 **Smart India Hackathon — Finalist** *(Team Achievement)*
+- 🎓 **Academic Excellence — CGPA 9.45 / 10** *(B.E. CSE, VTU Belagavi)*
+- 📈 **Top 10% Academic Performance** *(Undergraduate Engineering)*
+- 🥇 **Quiz Competition Winner** *(CSA Bangalore Chapter)*
 
 ---
 
 <div align="center">
-  <sub>Open to AI/ML opportunities, research collaborations, and challenging engineering problems.</sub>
+  <sub>Open to AI/ML engineering roles, research collaborations, and challenging intelligent systems problems.</sub>
 </div>
